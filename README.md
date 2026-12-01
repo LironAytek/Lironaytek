@@ -1,6 +1,6 @@
 # Hi there, My name is Liron Aytek! 🤙
 
-![Banner Image](https://media.licdn.com/dms/image/v2/D4D03AQHnZl6tV-Phgw/profile-displayphoto-crop_800_800/B4DZo_oDjyGQAI-/0/1762004057005?e=1797465600&v=beta&t=rCe1HUjV3i207P9u1eszdAnTommB00p3140-etnclCg)
+<img width="4000" height="2252" alt="20260810_191337" src="https://github.com/user-attachments/assets/f91931f8-f371-48e0-a969-eeecbe46f74d" />
 
 ## About Me ✍️
 
