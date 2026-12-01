@@ -1,4 +1,4 @@
-# Hi there, I'm Liron! !(https://github.githubassets.com/images/icons/emoji/unicode/1f9e0.png?v8)
+# Hi there, I'm Liron! ![emoji](https://github.githubassets.com/images/icons/emoji/unicode/1f9e0.png?v8)
 
 ![Banner Image](https://media.licdn.com/dms/image/v2/D4D03AQHnZl6tV-Phgw/profile-displayphoto-crop_800_800/B4DZo_oDjyGQAI-/0/1762004057005?e=1797465600&v=beta&t=rCe1HUjV3i207P9u1eszdAnTommB00p3140-etnclCg)
 
