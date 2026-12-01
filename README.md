@@ -1,16 +1,17 @@
-# Hi there, I'm [Your Name]! 👋
+# Hi there, I'm Liron! 👋
 
-![Banner Image](https://avatars.githubusercontent.com/u/92222392?s=400&u=2c6163cfc985ef04d09dc2665f2a3d01f438abfd&v=4)
+![Banner Image](https://media.licdn.com/dms/image/v2/D4D03AQHnZl6tV-Phgw/profile-displayphoto-crop_800_800/B4DZo_oDjyGQAI-/0/1762004057005?e=1797465600&v=beta&t=rCe1HUjV3i207P9u1eszdAnTommB00p3140-etnclCg)
 
 ## About Me 🚀
 
-I'm a passionate **[Your Job Title / Developer Role]** with experience in **[technologies you're proficient in]**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+I'm a passionate **[Full-Stack Web Developer]** that admire the beauty of technology. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+Building a project going step by step solving problems planning and designing is my complete satisfaction!
 
-- 🌱 Currently learning: **[new technologies or skills you're currently learning]**
-- 🔭 Working on: **[current projects or side-projects]**
-- 🌍 Languages: **[programming languages and human languages you speak]**
-- 📫 How to reach me: **[your email address or other contact information]**
-- ⚡ Fun fact: **[a fun fact about yourself]**
+- 🌱 Currently learning: **[JavaScript, AWS, backend]**
+- 🔭 Working on: **[Push-Ups counter]**
+- 🌍 Languages: **[English, Hebrew]**
+- 📫 How to reach me: **[lironaytek1@gmail.com]**
+- ⚡ Fun fact: **[An absolute "Gym Rat"]**
 
 ## My Skills 🧠
 
@@ -19,27 +20,25 @@ I'm a passionate **[Your Job Title / Developer Role]** with experience in **[tec
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![AWS](https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![MONGODB](	https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![EXPRESSJS](https://img.shields.io/badge/Express%20js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PYTHON](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
 
-*Replace the above skill badges with your own skills and expertise. To create more badges, use [checkout this repo](https://github.com/alexandresanlim/Badges4-README.md-Profile).*
 
 ## Featured Projects 💻
 
-### [Project 1 Title](project_1_link)
+### [Push-ups Counter](https://github.com/LironAytek/Push-Ups)
 
-![Project 1 Screenshot](project_1_screenshot_url)
+![Project 1 Screenshot](https://imgur.com/a/WK7nsup)
 
-**[Project 1 Title]** is a **[brief project description]** built with **[technologies used]**. This project demonstrates my ability to **[skills demonstrated by the project]**. You can check out the repository [here](project_1_repository_link).
+**[Push-Ups Counter]** is a **[Mobile web app that helps you to counter and track your push up reps and form, motivating and fun]** built with **[HTML, CSS, JS, TensorFlow.js, MoveNet]**. This project demonstrates my ability to **[Bring an idea to life using my coding skills, AI cooperation and management, Debugging, Organizing]**. You can check out the repository [here](https://github.com/LironAytek/Push-Ups).
 
-### [Project 2 Title](project_2_link)
-
-![Project 2 Screenshot](project_2_screenshot_url)
-
-**[Project 2 Title]** is a **[brief project description]** built with **[technologies used]**. This project showcases my skills in **[skills demonstrated by the project]**. You can check out the repository [here](project_2_repository_link).
 
 ## Get in Touch 📬
 
-- **[Personal Website / Blog]**(your_website_or_blog_link)
-- **[LinkedIn]**(your_linkedin_profile_link)
-- **[Twitter]**(your_twitter_profile_link)
+- **[LinkedIn]**(https://www.linkedin.com/in/liron-aytek-286733206)
+- **[Instagram]**(https://www.instagram.com/lironaytek/)
 
 
