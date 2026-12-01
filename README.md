@@ -29,7 +29,7 @@ Building a project going step by step solving problems planning and designing is
 
 ## Featured Projects 💻
 
-### [Push-ups Counter](https://github.com/LironAytek/Push-Ups)
+### [Push-ups Counter](https://lironaytek.github.io/Push-Ups/)
 
 <img width="2954" height="1688" alt="project screenshot" src="https://github.com/user-attachments/assets/643c92e1-1580-42f9-9a6e-07c0680a6955" />
 
