@@ -38,7 +38,7 @@ Building a project going step by step solving problems planning and designing is
 
 ## Get in Touch 📬
 
-- **LinkedIn**(https://www.linkedin.com/in/liron-aytek-286733206)
-- **Instagram**(https://www.instagram.com/lironaytek/)
+- **LinkedIn:** https://www.linkedin.com/in/liron-aytek-286733206
+- **Instagram:** https://www.instagram.com/lironaytek/
 
 
