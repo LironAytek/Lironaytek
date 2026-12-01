@@ -1,17 +1,17 @@
-# Hi there, I'm Liron! ![emoji](https://github.githubassets.com/images/icons/emoji/unicode/1f9e0.png?v8)
+# Hi there, My name is Liron Aytek! 🤙
 
 ![Banner Image](https://media.licdn.com/dms/image/v2/D4D03AQHnZl6tV-Phgw/profile-displayphoto-crop_800_800/B4DZo_oDjyGQAI-/0/1762004057005?e=1797465600&v=beta&t=rCe1HUjV3i207P9u1eszdAnTommB00p3140-etnclCg)
 
-## About Me 🚀
+## About Me ✍️
 
 I'm a passionate **[Full-Stack Web Developer]** that admire the beauty of technology. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
 Building a project going step by step solving problems planning and designing is my complete satisfaction!
 
-- 🌱 Currently learning: **[JavaScript, AWS, backend]**
-- 🔭 Working on: **[Push-Ups counter]**
+- 🕙 Currently learning: **[JavaScript, AWS, backend]**
+- 🛠️ Working on: **[Push-Ups counter]**
 - 🌍 Languages: **[English, Hebrew]**
 - 📫 How to reach me: **[lironaytek1@gmail.com]**
-- ⚡ Fun fact: **[An absolute "Gym Rat"]**
+- 🎉 Fun fact: **[An absolute "Gym Rat"]**
 
 ## My Skills 🧠
 
@@ -33,12 +33,12 @@ Building a project going step by step solving problems planning and designing is
 
 ![Project 1 Screenshot](https://imgur.com/a/WK7nsup)
 
-**[Push-Ups Counter]** is a **[Mobile web app that helps you to counter and track your push up reps and form, motivating and fun]** built with **[HTML, CSS, JS, TensorFlow.js, MoveNet]**. This project demonstrates my ability to **[Bring an idea to life using my coding skills, AI cooperation and management, Debugging, Organizing]**. You can check out the repository [here](https://github.com/LironAytek/Push-Ups).
+**Push-Ups Counter** is a **Mobile web app that helps you to counter and track your push up reps and form, motivating and fun** built with **HTML, CSS, JS, TensorFlow.js, MoveNet**. This project demonstrates my ability to **Bring an idea to life using my coding skills, AI cooperation and management, Debugging, Organizing**. You can check out the repository [here](https://github.com/LironAytek/Push-Ups).
 
 
 ## Get in Touch 📬
 
-- **[LinkedIn]**(https://www.linkedin.com/in/liron-aytek-286733206)
-- **[Instagram]**(https://www.instagram.com/lironaytek/)
+- **LinkedIn**(https://www.linkedin.com/in/liron-aytek-286733206)
+- **Instagram**(https://www.instagram.com/lironaytek/)
 
 
