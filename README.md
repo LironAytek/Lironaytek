@@ -35,7 +35,7 @@ Building a project going step by step solving problems planning and designing is
 
 ### [Push-ups Counter](https://lironaytek.github.io/Push-Ups/)
 
-<img width="2954" height="1688" alt="project screenshot" src="https://github.com/user-attachments/assets/643c92e1-1580-42f9-9a6e-07c0680a6955" />
+<img width="1616" height="1071" alt="Porject screenshot" src="https://github.com/user-attachments/assets/9b75a623-3411-4719-9e31-75c39c8354ed" />
 
 **Push-Ups Counter** is a **Mobile web app that helps you to counter and track your push up reps and form, motivating and fun** built with **HTML, CSS, JS, TensorFlow.js, MoveNet**. This project demonstrates my ability to **Bring an idea to life using my coding skills, AI cooperation and management, Debugging, Organizing**. You can check out the repository [here](https://github.com/LironAytek/Push-Ups).
 
