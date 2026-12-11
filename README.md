@@ -8,7 +8,7 @@ I'm a passionate **Full-Stack Web Developer** that admire the beauty of technolo
 Building a project going step by step solving problems planning and designing is my complete satisfaction!
 
 - 🕙 Currently learning: **JavaScript, AWS, backend**
-- 🛠️ Working on: **Push-Ups counter**
+- 🛠️ Working on: [Push-ups Counter](https://lironaytek.github.io/Push-Ups/)
 - 🌍 Languages: **English, Hebrew**
 - 📫 How to reach me: **lironaytek1@gmail.com**
 - 🎉 Fun fact: **An absolute "Gym Rat"**
