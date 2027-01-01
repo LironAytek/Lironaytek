@@ -88,6 +88,30 @@ Building a project step by step — solving problems, planning, and designing �
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://lironaytek.github.io/personalweb/">Personal Web Template</a></h3>
+      <a href="https://lironaytek.github.io/personalweb/">
+        <img width="100%" alt="Personal Web Template preview" src="https://raw.githubusercontent.com/LironAytek/personalweb/main/assets/undraw.png" />
+      </a>
+      <p>A lightweight, responsive personal website template built from scratch with <strong>semantic HTML and CSS Grid</strong> — my first proper website and a clean starting point for a personal landing page.</p>
+      <p align="center">
+        <a href="https://lironaytek.github.io/personalweb/"><strong>Live demo</strong></a>
+        ·
+        <a href="https://github.com/LironAytek/personalweb"><strong>Repository</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center"><a href="https://github.com/LironAytek/github-profile-readme-template">GitHub Profile README Template</a></h3>
+      <a href="https://github.com/LironAytek/github-profile-readme-template">
+        <img width="100%" alt="GitHub Profile README Template preview" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:155E75,100:06B6D4&height=220&section=header&text=Profile%20README&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=English%20and%20Hebrew%20templates&descAlignY=58&descSize=20" />
+      </a>
+      <p>Polished GitHub profile README templates in <strong>English and Hebrew</strong>, with animated headers, featured projects, and live activity cards.</p>
+      <p align="center">
+        <a href="https://github.com/LironAytek/github-profile-readme-template"><strong>Repository</strong></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ## GitHub Activity 📈
